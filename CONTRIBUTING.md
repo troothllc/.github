@@ -4,9 +4,9 @@ Thanks for helping. These rules are the same in every public Trooth repository, 
 
 ## What Trooth is, before you propose anything
 
-Trooth operates the Trooth Network: one public, signed, machine-readable record per company, carrying its identity, products and demos, commercial terms, domain and marketing links, people, documents, security and privacy posture, AI practices, procurement terms and relationships. It is Trooth's only product and it is free.
+Trooth builds Semanto: one signed, machine-readable copy of a company's public website facts (identity, products, pricing, policies, contacts, and security details), checked directly against the company's DNS key. Starting with Semanto is free.
 
-DNS says where a company is. A TLS certificate says the connection is authentic. The Trooth Network says who the company is and what it does with your data.
+DNS says where a company is. A TLS certificate says the connection is authentic. Semanto gives AI assistants and readers the signed company facts themselves.
 
 **Trooth witnesses and dates facts. It does not grade, rate or rank anyone.** That is a product boundary, not a missing feature, and it decides the fate of a whole class of contribution before it is written. A change that adds a number summarizing a company, a grade, a ranking, a pass mark, a badge that means "approved", or a check of a company against a named standard or certification, will be declined however good the code is. Where two sources disagree, both are published and neither wins. Where a fact is unknown, it is reported unknown rather than filled in.
 
